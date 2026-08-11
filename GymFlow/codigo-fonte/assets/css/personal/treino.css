@@ -1,0 +1,394 @@
+/* Ediçao de treino  */
+.mid_interface {
+  width: 600px;
+  height: 600px;
+  background: #424048;
+  border-radius: 20px;
+}
+.Ex_Options {
+  width: 500px;
+  height: 100px;
+  background-color: black;
+  border-radius: 20px;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  margin-left: 45px;
+}
+.btn-add {
+  background: #28a745;
+  color: white;
+}
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+.modal-content {
+  background: #2b2e34;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 600px;
+}
+.modal input {
+  width: 100%;
+  padding: 8px;
+}
+.btn-edit {
+  background: #ffc107;
+  color: black;
+}
+.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+.exercicios,
+.ficha {
+  padding: 20px;
+  border-radius: 8px;
+  flex: 1;
+}
+.exercicios h2,
+.ficha h2 {
+  margin-bottom: 10px;
+}
+.btn-save {
+  background: #007bff;
+  color: white;
+  margin-top: 20px;
+  width: 100%;
+}
+.container {
+  display: flex;
+  gap: 30px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background: #3a3d45;
+  margin: 5px 0;
+  border-radius: 5px;
+}
+
+.cima_text {
+  text-align: center;
+  margin-bottom: -50px;
+}
+
+.list-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  gap: 10px;
+  margin-top: 20px;
+}
+.list-container .fieldset {
+}
+
+.list-container .list {
+  height: 400px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.list-container .list-header,
+.list-container .list-footer {
+  flex-shrink: 0; /* Impede que o header e footer encolham */
+}
+.list-container .list-header .user_selected {
+}
+.list-container .list-header .user_selected {
+  cursor: pointer;
+}
+
+.list-container .list-header .user_selected .form_input_selected {
+  width: 100px;
+  text-align: start;
+  margin-right: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.list-container .list-header .input_search_user {
+  margin: auto;
+  margin-bottom: 10px;
+  width: 176px;
+}
+#user_list_seach .dropdown-item {
+  cursor: pointer;
+  width: 200px;
+  text-align: start;
+  margin-right: 5px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.list-container .list-header .dropdown-header {
+  width: 200px;
+  white-space: break-spaces;
+  text-align: center;
+}
+.list-container .list-body {
+  flex-grow: 1;
+  overflow-y: auto;
+  margin: 0;
+  padding: 0;
+}
+.list-container .list .list-footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+}
+.list-container .list .list-footer button {
+  width: 300px;
+  margin-bottom: 5px;
+}
+.list-container .list-left,
+.list-container .list-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  padding: 10px;
+}
+
+.list-container #listFichas {
+  width: 100%;
+  height: 100%;
+  margin-right: 5px;
+}
+.list-container #listFichas h6 {
+  text-align: center;
+}
+.list-container #listFichas .list-ficha-header {
+  width: 96%;
+}
+.list-container #listFichas .list-ficha-header .list-group-item {
+  background-color: #5a6f82;
+  color: #fff;
+  border: none;
+  padding: 5px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+.list-container #listFichas .list-ficha-exercicio > .list-group-item {
+  background-color: #5a6f82;
+  color: #fff;
+  border: none;
+  padding: 5px;
+}
+.list-container
+  #listFichas
+  .list-ficha-exercicio
+  .list-ficha-item-exercicio
+  .list-group-item {
+  background-color: #5a6f82;
+  color: #fff;
+  border: none;
+  padding: 5px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+.list-container #listFichas .btngroup {
+}
+.list-container #listFichas .btngroup span {
+  border-radius: 3px;
+  padding: 5px;
+}
+.list-container #listFichas .btngroup span::after {
+  display: none;
+}
+
+.list-container #listFichas .accordion-body {
+  background: #1a2730;
+  color: #fff;
+}
+.list-container #listFichas .accordion-button {
+  background: #45586c;
+  color: #fff;
+  padding: 11px 9px;
+}
+.list-container #listFichas .accordion-item {
+  border-color: #45586c;
+}
+
+.list .list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.list .list-header button {
+  width: 50px;
+  height: 36px;
+  padding: 0;
+  margin: 0;
+  margin-left: 7px;
+  font-size: 21px;
+  line-height: 1px;
+}
+.list .list-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0;
+}
+.list .list-body .list-item {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row;
+  align-items: center;
+  padding: 7px;
+
+  border-radius: 8px;
+  background-color: #45586c;
+}
+.list .list-body .list-item .item-icon {
+  width: 50px;
+}
+.list .list-body .list-item .item-icon img {
+  width: 50px;
+  height: 50px;
+
+  margin-right: 10px;
+}
+.list .list-body .list-item .item-title {
+  font-size: 16px;
+  font-weight: bold;
+  color: #fff;
+  display: flex;
+  width: 100%;
+  padding-left: 7px;
+  flex-direction: column;
+}
+.list .list-body .list-item .item-title span:nth-child(2) {
+  font-size: 14px;
+  font-weight: normal;
+  color: #fff;
+}
+.list .list-body .list-item .item-actions {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  width: 103px;
+}
+.list .list-body .list-item .item-actions .btn-action-add {
+  border: none;
+  border-radius: 100%;
+  width: 30px;
+  height: 30px;
+  margin: 0;
+  color: #fff;
+  font-size: 29px;
+  line-height: 1px;
+  font-weight: bold;
+  padding: 0;
+  background-color: rgba(176, 206, 226, 0.4);
+}
+.list .list-body .list-item .item-actions .btn-action-add::after {
+  display: none;
+}
+.container-left {
+  margin: auto;
+}
+
+.modal_container input:invalid {
+  border-color: #dc3545;
+}
+.modal_container input:valid {
+  border-color: #28a745;
+}
+
+.select-img .img-view {
+  height: 135px;
+  width: 135px;
+  border: 4px dashed #ffffff73;
+ 
+  border-radius: 9px;
+  overflow: hidden;
+}
+.select-img  .text-img-view{
+      font-size: 12px;
+    text-align: center;
+}
+.select-img .selected-img {
+  width: 156px;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+}
+.loading-img {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #45586c;
+  border-radius: 9px;
+}
+
+.select-img .img-view::after {
+  display: none;
+}
+
+.list-group .list-item {
+  padding: 10px;
+  margin-bottom: 5px;
+  background-color: #45586c;
+  border-radius: 5px;
+}
+
+.list-group .list-item small {
+  color: #b0c2e2;
+}
+.modal-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.modal-footer button {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.modal-footer button i {
+  font-size: 1.1em;
+}
+/* Estilo para o botão de visualizar fichas */
+.btn-action-view {
+  background-color: rgba(13, 110, 253, 0.4) !important;
+}
+
+.btn-action-view:hover {
+  background-color: rgba(13, 110, 253, 0.7) !important;
+}
+
+/* Estilo para o modal de visualização */
+#visualizarFichasModal .modal-body {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+
+#visualizarFichasModal .border-bottom {
+  border-bottom: 1px solid #45586c !important;
+}

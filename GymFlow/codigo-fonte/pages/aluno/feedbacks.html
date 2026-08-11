@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymFlow - Meus Feedbacks</title>
+  <link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+  <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiko:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- CSS do Projeto -->
+  <link rel="stylesheet" href="../../assets/css/gymflow.css">
+  <link rel="stylesheet" href="../../assets/css/theme.css">
+  <style>
+    .personal-trainer-info {
+      background: rgba(233, 93, 44, 0.1);
+      border-left: 3px solid #E95D2C;
+      padding: 10px;
+      margin-bottom: 10px;
+      border-radius: 5px;
+    }
+
+    .personal-trainer-info small {
+      color: rgba(255, 255, 255, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container page_root">
+    <div class="col-left">
+      <nav class="menu">
+        <img class="logo" src="../../assets/img/GF.png" alt="GymFlow Logo">
+        <ul>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Home">
+            <a href="./home.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Treinos">
+            <a href="./treino.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-barbell">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M2 12h1" />
+                <path d="M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2" />
+                <path d="M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                <path d="M9 12h6" />
+                <path d="M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                <path d="M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2" />
+                <path d="M22 12h-1" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Vídeos">
+            <a href="./videos.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-youtube">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z" />
+                <path d="M10 9l5 3l-5 3z" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu active" data-bs-toggle="tooltip" data-bs-placement="right" title="Feedbacks Enviados">
+            <a href="./feedbacks.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-message-circle">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 20l1.3 -3.9a9 8 0 1 1 3.4 2.9l-4.7 1" />
+                <path d="M12 12l0 .01" />
+                <path d="M8 12l0 .01" />
+                <path d="M16 12l0 .01" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Desconectar">
+            <a href="../../index.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-logout-2">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2" />
+                <path d="M15 12h-12l3 -3" />
+                <path d="M6 15l-3 -3" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="col-right">
+      <header class="root_header">
+        <div class="header-main">
+          <nav aria-label="breadcrumb" class="breadcrumb-nav">
+            <ol class="breadcrumb">
+              <li class="breadcrumb-item active" aria-current="page">Meus Feedbacks</li>
+            </ol>
+          </nav>
+          <div class="logo-gym">
+            <button id="themeToggle" class="theme-text-btn">
+              <i class="bi bi-moon-stars-fill"></i>
+              <span>Tema Escuro</span>
+            </button>
+            <img class="pucminas" src="../../assets/img/pucminas.png" alt="PucMinas">
+            <div class="acadPuc">
+              <span class="academia">--------------</span>
+              <span class="personal">--------</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="root_body">
+        <div class="container-fluid py-4">
+          <div class="row">
+            <div class="col-12">
+              <h2 class="mb-4">Meus Feedbacks Enviados</h2>
+
+              <div id="feedbacksContainer">
+                <!-- Feedbacks serão carregados aqui -->
+                <div class="d-flex justify-content-center">
+                  <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Carregando...</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="root_foot">
+        <span> GYMFLOW - Seu parceiro de treino | <a
+            href="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t2-gymflow/blob/main/documentos/06-Programa%C3%A7%C3%A3o%20de%20Funcionalidades.md"
+            target="_blank">📖
+            Manual de Usuário</a> | <a href="../termos_de_uso_GYMFLOW.pdf" target="_blank">📜 Termos de
+            Uso</a></span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript do Projeto -->
+  <script src="../../db/localStorage.js"></script>
+  <script src="../../assets/js/gymflow.js"></script>
+
+  <script src="../../assets/js/theme.js"></script>
+  <script src="../../assets/js/alunos/feedbacks.js"></script>
+</body>
+
+</html>

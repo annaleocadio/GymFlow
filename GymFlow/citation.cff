@@ -1,0 +1,24 @@
+message: Please cite this software using these metadata.
+title: Gymflow
+authors:
+  - family-names: Clara Miguel Leocádio
+    given-names: Anna 
+  - family-names: Pádua de Carvalho
+    given-names: Arthur
+  - family-names: Yuri Marra Baba
+    given-names: Gabriel
+  - family-names: Santos Lobo
+    given-names: Melquizedeque 
+  - family-names: Carvalho
+    given-names: Thiago 
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Alves Nogueira 
+    given-names: Simone
+keywords:
+  - Treinos
+  - Alunos
+  - Evolução
+repository-code: 
+version: 1.0.0
+date-released: 2025-06-08

@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymFlow - Painel do Personal</title>
+    <link rel="icon" type="image/x-icon" href="../../favicon.ico">
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../../assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="../../assets/css/gymflow.css">
+    <link rel="stylesheet" href="../../assets/css/personal/perfil.css">
+    <link rel="stylesheet" href="../../assets/css/theme.css">
+
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiko:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+
+    <div class="container page_root">
+        <div class="col-left">
+            <nav class="menu">
+                <img class="logo" src="../../assets/img/GF.png">
+                <ul>
+                    <!-- <li class="item-menu ">
+                        <a href="./home.html">
+
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                                <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                                <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+                            </svg>
+
+                        </a>
+                    </li> -->
+                    <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Treinos">
+                        <a href="./treino/treino.html">
+
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-barbell">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M2 12h1" />
+                                <path d="M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2" />
+                                <path
+                                    d="M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                                <path d="M9 12h6" />
+                                <path
+                                    d="M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                                <path d="M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2" />
+                                <path d="M22 12h-1" />
+                            </svg>
+                        </a>
+
+                    </li>
+                    <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Vídeos">
+                        <a href="./videos.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-youtube">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z" />
+                                <path d="M10 9l5 3l-5 3z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Feedbacks">
+                        <a href="./treino/feedbacks.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-message-circle">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M3 20l1.3 -3.9a9 8 0 1 1 3.4 2.9l-4.7 1" />
+                                <path d="M12 12l0 .01" />
+                                <path d="M8 12l0 .01" />
+                                <path d="M16 12l0 .01" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu active" data-bs-toggle="tooltip" data-bs-placement="right"
+                        title="Configuração de usuário">
+                        <a href="./perfil.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-user-circle">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+                                <path d="M12 10m-3 0a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+                                <path d="M6.168 18.849a4 4 0 0 1 3.832 -2.849h4a4 4 0 0 1 3.834 2.855" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Desconectar">
+                        <a href="../../index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-logout-2">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2" />
+                                <path d="M15 12h-12l3 -3" />
+                                <path d="M6 15l-3 -3" />
+                            </svg>
+                        </a>
+                    </li>
+
+                </ul>
+
+
+            </nav>
+        </div>
+        <div class="col-right">
+
+            <header class="root_header extended-header">
+                <div class="header-main">
+                    <nav aria-label="breadcrumb" class="breadcrumb-nav">
+                        <ol class="breadcrumb">
+                            <!-- <li class="breadcrumb-item"><a href="#">Treinos</a></li> -->
+                            <li class="breadcrumb-item active" aria-current="page">Configuração de usuário</li>
+                        </ol>
+                    </nav>
+
+                    <div class="logo-gym">
+                        <button id="themeToggle" class="theme-text-btn">
+                            <i class="bi bi-moon-stars-fill"></i>
+                            <span>Tema Escuro</span>
+                        </button>
+                        <img class="pucminas" src="../../assets/img/pucminas.png" alt="PucMinas">
+                        <div class="acadPuc">
+                            <span class="academia" id="userNamePerfil">Academia Puc Minas</span>
+                            <span class="personal" id="userTipoPerfil">Personal Trainer</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="extended-header-content">
+
+                    <div class="btn-toolbar" role="toolbar" aria-label="Toolbar with button groups">
+
+                        <div class="btn-group me-2" role="group" aria-label="Second group">
+                            <button type="button" class="btn bgg-primary" id="btnAddAluno" data-bs-toggle="modal"
+                                data-bs-target="#modalAluno">Cadastrar Aluno</button>
+                            <button type="button" class="btn bgg-primary" id="btnAddPersonal"
+                                onclick="abrirModalPersonal()">Cadastrar
+                                Personal</button>
+
+                        </div>
+                        <div class="btn-group" role="group" aria-label="Third group">
+                            <button type="button" data-bs-toggle="modal" data-bs-target="#modalCriarAlerta"
+                                class="btn btn-secondary">Criar Alerta</button>
+
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-secondary dropdown-toggle"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    Banco de dados
+                                </button>
+                                <ul class="dropdown-menu">
+                                    <li id="dow_db_json"><a class="dropdown-item" href="#">Baixar backup em json</a>
+                                    </li>
+                                    <input type="file" style="display: none;" id="input_db_json" accept=".json">
+                                    <li id="up_db_json"><a class="dropdown-item" href="#">Subir backup em json</a></li>
+                                    <li id="clear_localstorage"><a class="dropdown-item" href="#">Limpar localStorage
+                                        </a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div>
+            </header>
+
+            <main class="root_body">
+                <!-- <div class="text-end mb-3" role="group">
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#modalAluno">
+                        Cadastrar Aluno
+                    </button>
+                    <button type="button" class="btn btn-primary dropdown-toggle dropdown-toggle-split"
+                        onclick="abrirModalPersonal()" data-bs-toggle="tooltip" data-bs-placement="top"
+                        title="Clique para cadastrar um Personal">
+                        <span class="visually-hidden">Personal</span>
+                    </button>
+                </div> -->
+
+                <!-- Modal para criar Alerta -->
+                <div class="modal fade" id="modalCriarAlerta" data-bs-keyboard="false" data-bs-backdrop="static"
+                    tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                    <div class="modal-dialog">
+                        <div class="modal-content modal_container">
+
+                            <div class="modal-body">
+                                <!-- <button type="button" class="btn btn-outline-secondary close"
+                                    data-bs-dismiss="modal">Fechar</button> -->
+                                <fieldset class="fieldset">
+                                    <legend>Central de alertas</legend>
+                                    <div class="fieldset_container">
+                                        <div class="left">
+                                            <div class="input-group mb-2">
+                                                <label class="input-group-text dropdown-toggle user_selected"
+                                                    data-bs-toggle="dropdown" aria-expanded="false">
+
+                                                    <span id="form_alerta_user"
+                                                        class="form_input_selected">Usuário</span>
+                                                    <i class="bi bi-person-lines-fill"></i>
+                                                </label>
+
+                                                <ul class="dropdown-menu dropdown-menu-end">
+                                                    <div class="input-group input-group-sm input_search_user">
+                                                        <input type="text" class="form-control " id="input_search_user"
+                                                            placeholder="Buscar usuário">
+                                                    </div>
+                                                    <div id="user_list_seach">
+                                                        <li>
+                                                            <h6 class="dropdown-header">Nenhum usuário foi cadastrado.
+                                                            </h6>
+                                                        </li>
+
+
+                                                    </div>
+
+
+                                                </ul>
+                                            </div>
+
+
+                                            <div class="input-group mb-2">
+                                                <label class="input-group-text dropdown-toggle user_selected"
+                                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                                    <span id="form_alerta_agenda_view" class=""
+                                                        style="width: 73px;">Dia</span>
+                                                    <i class="bi bi-calendar-day"></i>
+                                                </label>
+                                                <ul class="dropdown-menu dropdown-menu-end">
+
+                                                    <div class="form-alert-data">
+
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="seg"
+                                                                href="#">Segunda</a></li>
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="ter"
+                                                                href="#">Terça</a></li>
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="qua"
+                                                                href="#">Quarta</a></li>
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="qui"
+                                                                href="#">Quinta</a></li>
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="sex"
+                                                                href="#">Sexta</a></li>
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="sab"
+                                                                href="#">Sábado</a></li>
+                                                        <li><a class="dropdown-item form_alerta_agenda_dia" value="dom"
+                                                                href="#">Domingo</a></li>
+
+                                                    </div>
+                                                </ul>
+
+                                                <label class="input-group-text dropdown-toggle user_selected"
+                                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                                    <span id="form_alerta_tipo" class=""
+                                                        style="width: 74px; ">Alerta</span>
+                                                    <i class="bi bi-exclamation-triangle-fill"></i>
+                                                </label>
+
+                                                <ul class="dropdown-menu dropdown-menu-end">
+                                                    <li><a class="dropdown-item form_alerta_tipo_selected"
+                                                            data-type="treino" href="#">Alerta de Treino</a></li>
+                                                    <li><a class="dropdown-item form_alerta_tipo_selected"
+                                                            data-type="performance" href="#">Alerta de performance</a>
+                                                    </li>
+                                                    <li><a class="dropdown-item form_alerta_tipo_selected"
+                                                            data-type="motivacional" href="#">Alerta motivacional</a>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div class="form-floating">
+                                                <textarea maxlength="120" class="form-control" id="form_alerta_texto"
+                                                    style="height: 100px"></textarea>
+                                                <label for="form_alerta_texto">Texto do alerta </label>
+                                                <p>Caracteres restantes: <span id="contador">80</span></p>
+                                            </div>
+                                            <span class="form-text-erro">Campos obrigatórios não preenchidos.</span>
+                                            <div class="btn-group" role="group" id="alerta-btn-group">
+                                                <button type="button" class="btn btn-secondary"
+                                                    id="excluirAlerta">Excluir</button>
+                                                <button type="button" class="btn bgg-primary"
+                                                    id="atualizarAlerta">Atualizar</button>
+                                                <button type="button" class="btn btn-secondary"
+                                                    id="cancelarAtualizacao">Cancelar</button>
+                                                <button type="button" class="btn bgg-primary" id="criarAlerta">Criar
+                                                    alerta</button>
+                                            </div>
+
+
+
+
+                                        </div>
+                                        <div class="right">
+                                            <h5 class="list-alerta-title">Alertas criados</h5>
+                                            <ol class="list-alertas list-group">
+                                                <li
+                                                    class="list-group-item d-flex justify-content-between align-items-start">
+                                                    <div class=" me-auto">
+
+                                                        <div class="item-header"><span
+                                                                class=" fw-bold text-truncate mr-2">Melquizedeque santos
+                                                                lobo</span> <span class="created">23/05</span> </div>
+                                                        <div class="item-footer">
+                                                            <div class="tag-grupo">
+                                                                <div class="tag tag-blue conectado"><span>Qua
+                                                                        07:00</span></div>
+                                                                <div class="tag tag-red "><span>Treino</span></div>
+
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-msg">Is simply dummy text of the printing and
+                                                            typesetting industry. Lorem Ipsum has been the industry's
+                                                        </div>
+
+                                                    </div>
+
+                                                </li>
+                                                <li
+                                                    class="list-group-item d-flex justify-content-between align-items-start">
+                                                    <div class=" me-auto">
+
+                                                        <div class="item-header"><span
+                                                                class=" fw-bold text-truncate">Melquizedeque santos
+                                                                lobo</span> <span class="created">23/05</span> </div>
+                                                        <div class="item-footer">
+                                                            <div class="tag-grupo">
+                                                                <div class="tag tag-blue conectado"><span>Qua
+                                                                        07:00</span></div>
+                                                                <div class="tag tag-red "><span>Treino</span></div>
+
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-msg">Is simply dummy text of the printing and
+                                                            typesetting industry. Lorem Ipsum has been the industry's
+                                                        </div>
+
+                                                    </div>
+
+                                                </li>
+                                                <li
+                                                    class="list-group-item d-flex justify-content-between align-items-start">
+                                                    <div class=" me-auto">
+
+                                                        <div class="item-header"><span
+                                                                class=" fw-bold text-truncate">Melquizedeque santos
+                                                                lobo</span> <span class="created">23/05</span> </div>
+                                                        <div class="item-footer">
+                                                            <div class="tag-grupo">
+                                                                <div class="tag tag-blue conectado"><span>Qua
+                                                                        07:00</span></div>
+                                                                <div class="tag tag-red "><span>Treino</span></div>
+
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-msg">Is simply dummy text of the printing and
+                                                            typesetting industry. Lorem Ipsum has been the industry's
+                                                        </div>
+
+                                                    </div>
+
+                                                </li>
+                                            </ol>
+
+                                        </div>
+
+                                    </div>
+
+
+                                    <div class="modal-footer-custom">
+                                        <button type="button" class="btn btn-outline-secondary"
+                                            data-bs-dismiss="modal">Fechar</button>
+                                    </div>
+                                </fieldset>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+                <!-- modal para criar Aluno -->
+                <div class="modal fade" id="modalAluno" tabindex="-1" aria-labelledby="modalAlunoLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                        <div class="modal-content p-4">
+                            <h5 class="modal-title mb-3" id="modalAlunoLabel">Cadastrar Aluno</h5>
+                            <!-- Nome, Genero, Idade e Nível de treino -->
+                            <form id="formAluno">
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nome</label>
+                                        <input type="text" class="form-control" id="nome" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Gênero</label>
+                                        <select class="form-select" id="genero" required>
+                                            <option value="">Selecione...</option>
+                                            <option>Masculino</option>
+                                            <option>Feminino</option>
+                                            <option>Outro</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Idade</label>
+                                        <input type="number" class="form-control" id="idade" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nível de treino</label>
+                                        <select class="form-select" id="nivel" required>
+                                            <option value="">Selecione...</option>
+                                            <option>Iniciante</option>
+                                            <option>Intermediário</option>
+                                            <option>Avançado</option>
+                                        </select>
+                                    </div>
+
+                                </div>
+                                <!-- calcular IMC -->
+                                <div class="imc-box mt-4">
+                                    <h6>IMC</h6>
+                                    <div class="row mb-3">
+                                        <div class="col-md-3">
+                                            <label class="form-label">Altura</label>
+                                            <input type="number" class="form-control" id="altura" placeholder="cm"
+                                                oninput="calcularIMC()">
+                                        </div>
+                                        <div class="col-md-3">
+                                            <label class="form-label">Peso</label>
+                                            <input type="number" class="form-control" id="peso" placeholder="kg"
+                                                oninput="calcularIMC()">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label">Seu IMC</label>
+                                            <input type="text" class="form-control" id="resultadoIMC" disabled>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- usuario e senha -->
+                                <div class="row mb-3 mt-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Usuário</label>
+                                        <input type="text" class="form-control" id="usuario" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Senha</label>
+                                        <input type="password" class="form-control" id="senha" required>
+                                    </div>
+                                </div>
+
+                                <div class="button-container mt-4">
+                                    <div>
+                                        <button class="btn btn-secondary me-2" data-bs-dismiss="modal">Cancelar</button>
+                                        <button type="button" class="btn btn-save" id="btnSalvarAluno">Salvar</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- Modal Personal -->
+                <div class="modal fade" id="modalPersonal" tabindex="-1" aria-labelledby="modalPersonalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg modal-dialog-centered">
+                        <div class="modal-content p-4">
+                            <h5 class="modal-title mb-3" id="modalPersonalLabel">Cadastrar Personal</h5>
+                            <!-- Nome e idade -->
+                            <form id="formAluno">
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Nome</label>
+                                        <input type="text" class="form-control" id="nomePersonal" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Idade</label>
+                                        <input type="number" class="form-control" id="idadePersonal" required>
+                                    </div>
+
+                                </div>
+                                <!-- usuario e senha -->
+                                <div class="row mb-3 mt-4">
+                                    <div class="col-md-6">
+                                        <label class="form-label">Usuário</label>
+                                        <input type="text" class="form-control" id="usuarioPersonal" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label">Senha</label>
+                                        <input type="password" class="form-control" id="senhaPersonal" required>
+                                    </div>
+                                </div>
+
+                                <div class="button-container mt-4">
+                                    <div>
+                                        <button class="btn btn-secondary me-2" data-bs-dismiss="modal">Cancelar</button>
+                                        <button type="button" class="btn btn-save"
+                                            id="btnSalvarPersonal">Salvar</button>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <!-- List para editar Aluno -->
+                <div class="table-responsive mt-4">
+                    <table class="table table-bordered table-dark table-hover text-white text-center align-middle"
+                        id="tabelaAlunos">
+                        <thead>
+                            <tr>
+                                <th>Nome</th>
+                                <th>Gênero</th>
+                                <th>Nível</th>
+                                <th>Idade</th>
+                                <th>IMC</th>
+                                <th>Ações</th>
+                            </tr>
+                        </thead>
+                        <tbody id="listaAlunos"></tbody>
+                    </table>
+                </div>
+                <!-- Rodapé -->
+            </main>
+            <footer class="root_foot">
+                <span> GYMFLOW - Seu parceiro de treino | <a
+                        href="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t2-gymflow/blob/main/documentos/06-Programa%C3%A7%C3%A3o%20de%20Funcionalidades.md"
+                        target="_blank">📖
+                        Manual de Usuário</a> | <a target="_blank" href="../termos_de_uso_GYMFLOW.pdf">📜 Termos
+                        de
+                        Uso</a></span>
+            </footer>
+        </div>
+
+    </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="../../assets/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript do Projeto -->
+    <script src="../../db/localStorage.js"></script>
+    <script src="../../assets/js/gymflow.js"></script>
+    <script src="../../assets/js/personal/perfil.js"></script>
+    <script src="../../assets/js/theme.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+            tooltipTriggerList.map(function (el) {
+                return new bootstrap.Tooltip(el);
+            });
+        });
+
+        /*/ Carregar e exibir o nome do usuário atual
+        document.addEventListener('DOMContentLoaded', function () {
+            const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+            const userNameElement = document.getElementById('userName');
+
+            if (currentUser && currentUser.nome) {
+                userNameElement.textContent = currentUser.nome;
+            }
+        });*/
+    </script>
+</body>
+
+</html>

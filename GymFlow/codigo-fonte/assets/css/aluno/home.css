@@ -1,0 +1,306 @@
+.root_body {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: self-start;
+  width: 100%;
+  height: 100%;
+}
+.root_body .root-body-left,
+.root_body .root-body-right {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.root-body-right {
+  align-items: flex-end;
+}
+
+/**
+ * CSS do Painel de Alertas do Aluno
+ * ----------------------------------
+ * Este arquivo contém os estilos utilizados no painel de alertas
+ * da interface do aluno no sistema GymFlow.
+ * Responsável por definir a aparência e o layout dos alertas exibidos.
+ */
+
+.painel-alertas {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  width: 400px;
+  margin-bottom: 13px;
+}
+.painel-alertas .painel-alerta-header {
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  background: #45586c;
+  padding: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0px 1px 6px #000000b8;
+}
+.painel-alertas .painel-alerta-header .painel-alerta-action span {
+  width: 33px;
+  height: 33px;
+  display: block;
+  padding: 6px 8px;
+}
+.painel-alertas
+  .painel-alerta-header
+  .painel-alerta-action
+  .dropdown-toggle:after {
+  display: none;
+}
+.painel-alertas .painel-alerta-content {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  border-radius: 5px;
+
+  border-top: none;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+  padding: 4px 7px;
+  background: #45586c69;
+}
+.painel-alertas .painel-alerta-content::-webkit-scrollbar {
+  display: none; /* Oculta a barra de rolagem */
+}
+.alerta {
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-left: 4px solid transparent;
+  background-color: #b0cee231;
+  position: relative;
+}
+
+.alerta:hover {
+  transform: translateY(-2px);
+}
+
+.alerta.unread {
+  border-left-color: #f4511e;
+}
+
+.alerta.treino {
+  border-left-color: #d81b60;
+}
+
+.alerta.performance {
+  border-left-color: #8e24aa;
+}
+
+.alerta.motivacional {
+  border-left-color: #03a9f4;
+}
+
+.alerta-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  flex-shrink: 0;
+}
+
+.alerta.treino .alerta-icon {
+  background-color: #d81b60;
+}
+
+.alerta.performance .alerta-icon {
+  background-color: #8e24aa;
+}
+
+.alerta.motivacional .alerta-icon {
+  background-color: #03a9f4;
+}
+
+.alerta-content {
+  flex-grow: 1;
+}
+
+.alerta-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+
+.alerta-message {
+  font-size: 14px;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.alerta-time {
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.alerta-actions {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  display: flex;
+  gap: 5px;
+  opacity: 0;
+}
+
+/*****************************************************/
+
+.calendario-semana {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.calendario-semana .day-semana {
+  height: 60px;
+  width: 60px;
+  padding: 2px;
+  cursor: pointer;
+  display: flex;
+  font-size: 13px;
+  border-radius: 5px;
+  font-weight: bold;
+  flex-direction: column;
+  align-items: center;
+  margin-right: 5px;
+  background-color: rgba(176, 206, 226, 0.1);
+}
+
+.calendario-semana .day-semana.hoje {
+  border: 1px solid rgb(255, 255, 255);
+  color: white;
+}
+.calendario-semana .day-semana.treino {
+  border: none;
+  background-color: #e95d2c;
+  color: white;
+}
+.calendario-semana .day-semana.agenda {
+  background: #fff;
+  color: #1a2730;
+}
+.calendario-semana .day-semana span {
+}
+
+#titulo-fichas-hoje span {
+  font-size: 18px;
+  text-transform: uppercase;
+  color: #e95d2c;
+}
+
+.painel-fichas {
+  overflow-y: auto;
+  width: 400px;
+  height: 310px;
+}
+
+.painel-ficha-content .ficha-item {
+  height: 120px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px;
+  background: #455865;
+  border-radius: 10px;
+  margin-bottom: 9px;
+  border: 1px solid #66727a;
+  box-shadow: 0px 0px 12px #0;
+}
+
+.painel-ficha-content .ficha-item .ficha-imagem {
+  width: 110px;
+  height: 110px;
+  border-radius: 10px;
+  background-color: #ccc;
+}
+.painel-ficha-content .ficha-item .ficha-imagem img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+}
+.painel-ficha-content .ficha-item .ficha-info {
+  flex: 1;
+  height: 100%;
+  padding: 9px 6px;
+  margin-left: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: self-start;
+}
+.painel-ficha-content .ficha-item .ficha-info .ficha-detalhes {
+  display: flex;
+  flex-direction: column;
+}
+.painel-ficha-content .ficha-item .ficha-info .ficha-titulo {
+  font-size: 19px;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.painel-ficha-titulo {
+  margin: 13px 0px;
+  display: block;
+  text-transform: uppercase;
+}
+
+.painel-progresso {
+  background: #455865;
+  width: 400px;
+  border-radius: 10px;
+  padding: 5px;
+  border: 1px solid #66727a;
+  box-shadow: 0px 0px 12px #0;
+  margin-top: 7px;
+}
+
+.painel-progresso .painel-progresso-header {
+  display: flex;
+  justify-content: space-between;
+  margin: 0 10px;
+}
+.painel-progresso .progresso-barra {
+  position: relative;
+  height: 18px;
+  margin: 5px 10px;
+  background: #5a6f82;
+  border-radius: 9px;
+}
+.painel-progresso .progresso-barra .barra-preenchimento {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  background-color: #e95d2c;
+  border-radius: 10px;
+}
+.painel-progresso .progresso-barra .progresso-texto {
+  position: absolute;
+  top: 2px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-weight: bold;
+  font-size: 13px;
+}

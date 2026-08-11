@@ -1,0 +1,37 @@
+/* Exercise Card Styles */
+.exercise-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.exercise-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Exercise Details Page */
+.exercise-meta .meta-item {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.exercise-meta .meta-item i {
+    margin-right: 0.5rem;
+    color: #0d6efd;
+}
+
+#exercicio-imagem {
+    max-height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.placeholder-icon {
+    font-size: 3rem;
+    color: #6c757d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    background-color: #f8f9fa;
+    border-radius: 0.25rem;
+} 

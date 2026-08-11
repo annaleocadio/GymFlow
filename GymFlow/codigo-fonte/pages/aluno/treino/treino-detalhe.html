@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GymFlow - Detalhes do Treino</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+  <link rel="icon" type="image/x-icon" href="../../../favicon.ico">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Amiko:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- CSS do Projeto -->
+  <link rel="stylesheet" href="../../../assets/css/gymflow.css">
+  <link rel="stylesheet" href="../../../assets/css/aluno/treino-detalhe.css">
+</head>
+
+<body>
+
+  <div class="container page_root">
+    <div class="col-left">
+      <nav class="menu">
+        <img class="logo" src="../../../assets/img/GF.png">
+        <ul>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Home">
+            <a href="../home.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu active" data-bs-toggle="tooltip" data-bs-placement="right" title="Treinos">
+            <a href="../treino.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-barbell">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M2 12h1" />
+                <path d="M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2" />
+                <path d="M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                <path d="M9 12h6" />
+                <path d="M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                <path d="M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2" />
+                <path d="M22 12h-1" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Vídeos">
+            <a href="../videos.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-youtube">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z" />
+                <path d="M10 9l5 3l-5 3z" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Feedbacks Enviados">
+            <a href="../feedbacks.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-message-circle">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M3 20l1.3 -3.9a9 8 0 1 1 3.4 2.9l-4.7 1" />
+                <path d="M12 12l0 .01" />
+                <path d="M8 12l0 .01" />
+                <path d="M16 12l0 .01" />
+              </svg>
+            </a>
+          </li>
+          <li class="item-menu" data-bs-toggle="tooltip" data-bs-placement="right" title="Desconectar">
+            <a href="../../../index.html">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+                class="icon icon-tabler icons-tabler-outline icon-tabler-logout-2">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <path d="M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2" />
+                <path d="M15 12h-12l3 -3" />
+                <path d="M6 15l-3 -3" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+    <div class="col-right">
+      <header class="root_header">
+        <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+          <!-- Custom breadcrumb that replaces the default breadcrumb -->
+          <div class="custom-breadcrumb" id="custom-breadcrumb">
+            <a href="../treino.html" class="breadcrumb-link">TREINO</a> <span
+              class="custom-breadcrumb-separator">&gt;</span> <span id="breadcrumb-treino-nome">Detalhes do
+              Treino</span>
+          </div>
+          <div class="logo-gym">
+            <img class="pucminas" src="../../../assets/img/pucminas.png" alt="PucMinas">
+            <div class="acadPuc">
+              <span class="academia">Academia Puc Minas</span>
+              <span class="personal">Personal Trainer</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="root_body">
+        <div class="container-fluid py-4" id="treinoContainer">
+          <div class="row">
+            <div class="col-12">
+              <!-- We don't need this heading anymore as we have the custom breadcrumb -->
+              <!-- <h1 id="treino-nome" class="mb-4">Detalhes do Treino</h1> -->
+
+              <div class="text-center">
+                <button class="start-training-btn">Iniciar treino</button>
+              </div>
+
+              <!-- Controles de modo treinamento (ocultos por padrão) -->
+              <div class="training-mode-controls">
+                <div class="timer-box">
+                  <span class="timer-display">00:00</span>
+                </div>
+
+                <div class="progress-container">
+                  <div class="progress-label">Concluído até agora</div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar"></div>
+                    <div class="progress-text">0%</div>
+                  </div>
+                </div>
+
+                <button class="end-training-btn">Finalizar treino</button>
+              </div>
+
+              <div id="exerciciosContainer" class="exercise-list mt-4">
+                <!-- Aqui serão carregados os exercícios do treino -->
+                <div class="d-flex justify-content-center">
+                  <div class="spinner-border text-primary" role="status">
+                    <span class="visually-hidden">Carregando...</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <footer class="root_foot">
+        <span> GYMFLOW - Seu parceiro de treino | <a
+            href="https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e1-proj-web-t2-gymflow/blob/main/documentos/06-Programa%C3%A7%C3%A3o%20de%20Funcionalidades.md"
+            target="_blank">📖
+            Manual de Usuário</a> | <a href="../../termos_de_uso_GYMFLOW.pdf" target="_blank">📜 Termos de
+            Uso</a></span>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Feedback Modal -->
+  <div class="modal fade" id="feedbackModal" tabindex="-1" aria-labelledby="feedbackModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content modal_container">
+        <div class="modal-header">
+          <h5 class="modal-title" id="feedbackModalLabel">Como foi seu treino?</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="emoji-feedback text-center mb-4">
+            <div class="d-flex justify-content-center gap-4">
+              <div class="emoji-option" data-value="1">
+                <i class="bi bi-emoji-frown" style="font-size: 2rem;"></i>
+                <div>Ruim</div>
+              </div>
+              <div class="emoji-option" data-value="2">
+                <i class="bi bi-emoji-neutral" style="font-size: 2rem;"></i>
+                <div>Regular</div>
+              </div>
+              <div class="emoji-option" data-value="3">
+                <i class="bi bi-emoji-smile" style="font-size: 2rem;"></i>
+                <div>Bom</div>
+              </div>
+              <div class="emoji-option" data-value="4">
+                <i class="bi bi-emoji-heart-eyes" style="font-size: 2rem;"></i>
+                <div>Excelente</div>
+              </div>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="feedbackText" class="form-label">Deixe seu comentário sobre o treino:</label>
+            <textarea class="form-control" id="feedbackText" rows="4"
+              placeholder="Como foi sua experiência com este treino? O que achou da intensidade?"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="tema-botao-black" data-bs-dismiss="modal">Cancelar</button>
+          <button type="button" class="tema-botao" id="submitFeedback">Finalizar Treino</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript do Projeto -->
+  <script src="../../../db/localStorage.js"></script>
+  <script src="../../../assets/js/gymflow.js"></script>
+  <script src="../../../assets/js/alunos/treino-detalhe.js"></script>
+  <script>
+    /*/ Carregar e exibir o nome do usuário atual
+    document.addEventListener('DOMContentLoaded', function () {
+      const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+      const userNameElement = document.getElementById('userName');
+
+      if (currentUser && currentUser.nome) {
+        userNameElement.textContent = currentUser.nome;
+      }
+    });*/
+    document.addEventListener('DOMContentLoaded', function () {
+      const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'));
+      tooltipTriggerList.map(function (el) {
+        return new bootstrap.Tooltip(el);
+      });
+    });
+  </script>
+</body>
+
+</html>

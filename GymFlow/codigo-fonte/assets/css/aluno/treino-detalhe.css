@@ -1,0 +1,417 @@
+/* Estilos específicos para a página de detalhes do treino */
+
+/* Customização do breadcrumb */
+.header-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.custom-breadcrumb {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 28px;
+    line-height: 1.2;
+    padding: 8px 0;
+}
+
+.breadcrumb-link {
+  color: #FFFFFF;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+  color: #E95D2C;
+  text-decoration: none;
+}
+
+.custom-breadcrumb-separator {
+  margin: 0 10px;
+}
+
+.exercise-list {
+  margin-top: 2rem;
+}
+
+.exercise-card {
+  position: relative;
+  background: rgba(176, 206, 226, 0.5);
+  border: 1px solid rgba(176, 206, 226, 0.5);
+  border-radius: 10px;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  color: #FFFFFF;
+  overflow: hidden;
+  min-height: 149px;
+  display: flex;
+  align-items: center;
+}
+
+.exercise-image {
+  width: 100px;
+  height: 100px;
+  border: 1px solid #FFFFFF;
+  border-radius: 8px;
+  background: #45586C;
+  margin-right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.exercise-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.exercise-image .placeholder-icon {
+  font-size: 40px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.exercise-details {
+  flex: 1;
+}
+
+.exercise-name {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  text-decoration-line: underline;
+  color: #FFFFFF;
+  margin-bottom: 15px;
+}
+
+.exercise-meta {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 10px;
+  gap: 30px;
+}
+
+.exercise-series, 
+.exercise-weight, 
+.exercise-rest {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  color: #FFFFFF;
+  opacity: 0.5;
+  display: flex;
+  align-items: center;
+}
+
+.meta-icon {
+  margin-right: 8px;
+  font-size: 20px;
+}
+
+.start-training-btn {
+  background-color: #E95D2C;
+  border: 1px solid #E95D2C;
+  border-radius: 10px;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  padding: 8px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-block;
+  margin: 20px auto 40px;
+  text-align: center;
+}
+
+.start-training-btn:hover {
+  background-color: #c04a24;
+}
+
+/* Estado quando há treino em andamento para outra ficha */
+.start-training-btn.has-active-training {
+  background-color: #FFC107;
+  border-color: #FFC107;
+  color: #000;
+  position: relative;
+}
+
+.start-training-btn.has-active-training:hover {
+  background-color: #FFB300;
+}
+
+.start-training-btn.has-active-training::after {
+  content: "⚠️ Treino em andamento";
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* Estado quando treino está ativo para esta ficha */
+.start-training-btn.training-active {
+  background-color: #28A745;
+  border-color: #28A745;
+  color: #FFFFFF;
+}
+
+.start-training-btn.training-active:hover {
+  background-color: #218838;
+}
+
+.start-training-btn.training-active::after {
+  content: "✓ Treino em andamento";
+  display: block;
+  font-size: 14px;
+  font-weight: 400;
+  margin-top: 4px;
+}
+
+/* Estilos para modo de treinamento */
+.training-mode-controls {
+  display: none; /* Escondido por padrão */
+  margin-bottom: 30px;
+}
+
+.training-mode-active .training-mode-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.training-mode-active .start-training-btn {
+  display: none;
+}
+
+.timer-box {
+  background: rgba(176, 206, 226, 0.51);
+  border-radius: 10px;
+  padding: 8px 20px;
+  width: 250px;
+  height: 51px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timer-display {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+  color: #FFFFFF;
+}
+
+.end-training-btn {
+  background-color: #E95D2C;
+  border: 1px solid #E95D2C;
+  border-radius: 10px;
+  color: #FFFFFF;
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 34px;
+  padding: 8px 15px;
+  cursor: pointer;
+  min-width: 200px;
+  height: 51px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.end-training-btn:hover {
+  background-color: #c04a24;
+}
+
+.progress-container {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.progress-label {
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+  color: #FFFFFF;
+  margin-bottom: 5px;
+}
+
+.progress-bar-container {
+  background: rgba(176, 206, 226, 0.26);
+  border-radius: 20px;
+  height: 36px;
+  width: 100%;
+  position: relative;
+}
+
+.progress-bar {
+  background: #E95D2C;
+  border-radius: 20px;
+  height: 100%;
+  width: 0%; /* Começa em 0% */
+  transition: width 0.5s ease;
+}
+
+.progress-text {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+  color: #FFFFFF;
+}
+
+/* Estilos para exercícios em modo de treinamento */
+.exercise-card.completed .exercise-image {
+  border: 3px solid #E95D2C;
+}
+
+.exercise-number {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  top: 0;
+  left: 100px;
+  background: #E95D2C;
+  border-radius: 0px 10px 0px 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #FFFFFF;
+  font-weight: bold;
+}
+
+.exercise-check {
+  position: absolute;
+  width: 52px;
+  height: 52px;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(176, 206, 226, 0.44);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.exercise-check.completed {
+  background: #E95D2C;
+}
+
+.exercise-check i {
+  color: #FFFFFF;
+  font-size: 30px;
+  display: none;
+}
+
+.exercise-check.completed i {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .exercise-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px;
+  }
+  
+  .exercise-image {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  
+  .exercise-meta {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .exercise-name {
+    font-size: 24px;
+  }
+  
+  .exercise-series, 
+  .exercise-weight, 
+  .exercise-rest {
+    font-size: 20px;
+  }
+  
+  .training-mode-controls {
+    flex-direction: column;
+  }
+  
+  .progress-container {
+    margin: 20px 0;
+    width: 100%;
+  }
+  
+  .timer-box, 
+  .end-training-btn {
+    width: 100%;
+  }
+}
+
+/* Feedback Modal Styles */
+.emoji-option {
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  color: #FFFFFF;
+}
+
+.emoji-option:hover {
+  background: rgba(176, 206, 226, 0.2);
+  transform: scale(1.1);
+}
+
+.emoji-option.selected {
+  background: rgba(233, 93, 44, 0.2);
+  color: #E95D2C;
+}
+
+.emoji-option i {
+  margin-bottom: 8px;
+}
+
+#feedbackText {
+  background: rgba(176, 206, 226, 0.1);
+  border: 1px solid rgba(176, 206, 226, 0.2);
+  color: #FFFFFF;
+  border-radius: 10px;
+}
+
+#feedbackText:focus {
+  background: rgba(176, 206, 226, 0.15);
+  border-color: #E95D2C;
+  box-shadow: 0 0 0 0.2rem rgba(233, 93, 44, 0.25);
+}
+
+#feedbackText::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+/* End Feedback Modal Styles */ 

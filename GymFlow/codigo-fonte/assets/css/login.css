@@ -1,0 +1,196 @@
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    display: flex;
+    justify-content: flex-start;
+    /* empurra o conteúdo para a direita */
+}
+
+body,
+html {
+    height: 100%;
+    min-height: 100vh;
+}
+
+body {
+    background-image: url('../img/treinos/gymflow2.jpg');
+    background-size: cover;
+    /* Faz a imagem cobrir todo o fundo */
+    background-position: center;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    color: (#ffffff);
+    font-family: 'Amiko', sans-serif;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    /* preto com opacidade 80% */
+    z-index: 0;
+}
+
+.content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+.row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.col-left,
+.col-right {
+    flex: 1;
+    max-width: 500px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.col-left img {
+    margin-bottom: 2rem;
+}
+
+.col-left strong {
+    font-family: 'Amiko', sans-serif;
+    font-weight: 700;
+    font-size: 1.6rem;
+    line-height: 2rem;
+}
+
+.col-left p {
+    font-family: 'Amiko', sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    padding: 1.5rem;
+    color: #333;
+    text-align: center;
+}
+
+.card-body {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: #424048;
+
+}
+
+.col-right .card-body .card-title {
+    color: #e95d2c;
+    font-weight: 700;
+    font-size: 2rem;
+    line-height: 2rem;
+}
+
+.col-right .card-body span {
+    margin-bottom: 17px;
+}
+
+.col-right .card-body .form-group {
+    margin-bottom: 28px;
+}
+
+.col-right .card-body .form-group input {
+
+    font-size: 19px;
+    color: #424048;
+
+}
+
+.col-right .card-body .form-group label {
+    font-size: 19px;
+    color: #424048;
+}
+
+.col-right .card-body .form-link {
+    margin-top: 17px;
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.6rem;
+
+}
+
+.col-right .card-body .form-link a {
+    color: #e95d2c;
+    /* text-decoration: none; */
+}
+
+.col-right .card-body .btn-entrar {
+    background-color: #e95d2c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    height: 45px;
+    padding: 8px;
+    font-weight: bold;
+    font-size: 19px;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.form-floating {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+    height: 47px;
+    width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.password-toggle i {
+    color: #424048;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.password-toggle i:hover {
+    color: #495057;
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .col-left,
+    .col-right {
+        max-width: 100%;
+    }
+}

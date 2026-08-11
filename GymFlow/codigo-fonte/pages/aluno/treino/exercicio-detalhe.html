@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymFlow - Detalhes do Exercício</title>
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="../../../assets/css/bootstrap.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- CSS do Projeto -->
+    <link rel="stylesheet" href="../../../assets/css/gymflow.css">
+    <link rel="stylesheet" href="../../../assets/css/aluno/exercicio-detalhe.css">
+</head>
+
+<body>
+    <div class="container page_root">
+        <div class="col-left">
+            <nav class="menu">
+                <img class="logo" src="../../../assets/img/GF.png">
+                <ul>
+                    <li class="item-menu">
+                        <a href="../home.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-home">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M5 12l-2 0l9 -9l9 9l-2 0" />
+                                <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" />
+                                <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu active">
+                        <a href="../treino.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-barbell">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M2 12h1" />
+                                <path d="M6 8h-2a1 1 0 0 0 -1 1v6a1 1 0 0 0 1 1h2" />
+                                <path
+                                    d="M6 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                                <path d="M9 12h6" />
+                                <path
+                                    d="M15 7v10a1 1 0 0 0 1 1h1a1 1 0 0 0 1 -1v-10a1 1 0 0 0 -1 -1h-1a1 1 0 0 0 -1 1z" />
+                                <path d="M18 8h2a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-2" />
+                                <path d="M22 12h-1" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="../videos.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-youtube">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8z" />
+                                <path d="M10 9l5 3l-5 3z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="../feedbacks.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-message-circle">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M3 20l1.3 -3.9a9 8 0 1 1 3.4 2.9l-4.7 1" />
+                                <path d="M12 12l0 .01" />
+                                <path d="M8 12l0 .01" />
+                                <path d="M16 12l0 .01" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="item-menu">
+                        <a href="../../../index.html">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-logout-2">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M10 8v-2a2 2 0 0 1 2 -2h7a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-7a2 2 0 0 1 -2 -2v-2" />
+                                <path d="M15 12h-12l3 -3" />
+                                <path d="M6 15l-3 -3" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+        <div class="col-right">
+            <header class="root_header">
+                <div class="header-main" style="display: flex; align-items: center; justify-content: space-between;">
+                    <!-- Custom breadcrumb that matches treino-detalhe.html -->
+                    <div class="custom-breadcrumb" id="custom-breadcrumb">
+                        <a href="../treino.html" class="breadcrumb-link">TREINO</a>
+                        <span class="custom-breadcrumb-separator">&gt;</span>
+                        <a href="#" id="treino-link" class="breadcrumb-link">A - PERNA E ABDÔMEN</a>
+                        <span class="custom-breadcrumb-separator">&gt;</span>
+                        <span id="exercicio-nome" class="breadcrumb-current">AGACHAMENTO LIVRE</span>
+                    </div>
+                    <div class="logo-gym">
+                        <img class="pucminas" src="../../../assets/img/pucminas.png" alt="PucMinas">
+                        <div class="acadPuc">
+                            <span class="academia">Academia Puc Minas</span>
+                            <span class="personal">Personal Trainer</span>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <main class="root_body">
+                <div class="container-fluid py-4">
+                    <div class="exercise-content">
+                        <!-- Back Button -->
+                        <a href="#" class="back-button" id="back-button">
+                            <i class="bi bi-arrow-left"></i>
+                            <span>Voltar</span>
+                        </a>
+
+                        <!-- Exercise Title -->
+                        <h2 class="exercise-title" id="exercicio-titulo">Detalhes do exercício</h2>
+
+                        <!-- Main Content Layout -->
+                        <div class="exercise-layout">
+                            <!-- Left column - Image -->
+                            <div class="exercise-image-container">
+                                <img id="exercicio-imagem" src="" alt="Imagem do Exercício" class="exercise-image">
+                            </div>
+
+                            <!-- Right column - Meta and Notes -->
+                            <div class="exercise-details-column">
+                                <!-- Meta boxes row -->
+                                <div class="meta-boxes-row">
+                                    <!-- Series and Reps -->
+                                    <div class="meta-box">
+                                        <h3 class="meta-box-title">Séries e repetições</h3>
+                                        <div class="meta-box-value" id="exercicio-series">3×12</div>
+                                    </div>
+
+                                    <!-- Weight/Carga -->
+                                    <div class="meta-box carga-box">
+                                        <div class="carga-header">
+                                            <h3 class="meta-box-title">Carga (kg)</h3>
+                                            <button class="edit-carga-btn" id="edit-carga-btn">
+                                                <i class="bi bi-pencil-square"></i>
+                                            </button>
+                                        </div>
+                                        <div class="carga-value-container">
+                                            <div class="meta-box-value" id="exercicio-carga">0.0</div>
+                                            <div class="carga-edit-container" style="display: none;">
+                                                <input type="number" id="carga-input" step="0.5" min="0"
+                                                    class="carga-input">
+                                                <div class="carga-buttons">
+                                                    <button class="carga-btn confirm" id="confirm-carga">
+                                                        <i class="bi bi-check-lg"></i>
+                                                    </button>
+                                                    <button class="carga-btn cancel" id="cancel-carga">
+                                                        <i class="bi bi-x-lg"></i>
+                                                    </button>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- Rest Time -->
+                                    <div class="meta-box">
+                                        <h3 class="meta-box-title">Descanso entre séries</h3>
+                                        <div class="meta-box-value" id="exercicio-descanso">01:00</div>
+                                    </div>
+                                </div>
+
+                                <!-- Notes Section -->
+                                <div class="notes-section">
+                                    <h3 class="notes-title">Minhas anotações</h3>
+                                    <textarea class="notes-input" id="exercicio-instrucoes"
+                                        placeholder="Exemplo: ajuste do banco, altura da maquina, dificuldades..."></textarea>
+                                    <button class="save-button">Salvar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="root_foot">
+                <span>GYMFLOW - Seu parceiro de treino | <a href="#">📞 Suporte</a> | <a href="#">📜 Termos de
+                        Uso</a></span>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../../../assets/js/bootstrap.bundle.min.js"></script>
+    <script src="../../../db/localStorage.js"></script>
+    <script src="../../../assets/js/gymflow.js"></script>
+
+    <script src="../../../assets/js/alunos/exercicio-detalhe.js"></script>
+</body>
+
+</html>

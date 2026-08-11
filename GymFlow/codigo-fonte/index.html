@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymFlow</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+    <!-- CSS do Projeto -->
+    <link rel="stylesheet" href="assets/css/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiko:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body>
+    <!-- Camada escura semi-transparente sobre a imagem de fundo -->
+    <div class="overlay"></div>
+
+    <!-- Conteúdo principal com z-index acima da overlay -->
+    <div class="content">
+        <section class="container">
+            <div class="row">
+                <div class="col-left">
+                    <img src="assets/img/GF.png" alt="GymFlow">
+                    <strong>Bem-vindo ao GymFlow!</strong>
+                    <p>
+                        Alcance seus objetivos de fitness com treinos personalizados. Seja você um aluno ou um personal
+                        trainer, o GymFlow é para você!
+                    </p>
+                </div>
+
+                <div class="col-right">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Acesse sua conta</h5>
+                            <span>Faça login para acessar seus treinos personalizados.</span>
+                            <form class="form-group">
+                                <div class="form-floating mb-3">
+                                    <input type="Login" class="form-control" id="floatingInput"
+                                        placeholder="name@example.com">
+                                    <label for="floatingInput">Usuário</label>
+                                </div>
+                                <div class="form-floating">
+                                    <input type="password" class="form-control" id="floatingPassword"
+                                        placeholder="Password" autocomplete="off">
+                                    <label for="floatingPassword">Senha</label>
+                                    <span class="password-toggle" onclick="togglePassword()">
+                                        <i class="bi bi-eye" id="toggleIcon"></i>
+                                    </span>
+                                </div>
+                                <div id="loginError" class="alert alert-danger d-none" role="alert">
+                                    Login ou senha inválidos. Por favor, tente novamente.
+                                </div>
+                                <!-- <div class="form-link">
+                                    <a href="#">Esqueceu sua senha?</a>
+                                </div> -->
+                            </form>
+                            <button onclick="validarLogin()" class="btn btn-entrar">Entrar</button>
+                            <div class="form-link">
+                                <span>Ainda não tem uma conta?</span>
+                                <a href="#">Cadastre-se</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <!-- JavaScript do Projeto -->
+    <script src="./db/localStorage.js"></script>
+    <script src="assets/js/gymflow.js"></script>
+    <script>
+        function handleLogin() {
+            const userType = validarLogin();
+            if (userType === 'aluno') {
+                window.location.href = 'pages/aluno/home.html';
+            } else if (userType === 'personal') {
+                window.location.href = 'pages/personal/home.html';
+            }
+        }
+    </script>
+</body>
+
+</html>
